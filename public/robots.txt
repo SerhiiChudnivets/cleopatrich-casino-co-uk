@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://firejackpots-casino.co.uk/sitemap.xml
+Sitemap: https://cleopatrich-casino.co.uk/sitemap.xml
