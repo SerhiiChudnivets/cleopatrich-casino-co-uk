@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"XqE90Cd3kzCNek0TmXcjh_W_GGN-WC0NEtxsumqgF78\" />\n<link rel=\"canonical\" href=\"https://cleopatrich-casino.co.uk/\">\n\n",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -482,8 +482,8 @@
     }
   ],
   "url": "cleopatrich-casino.co.uk",
-  "_generated_at": "2026-12-16T13:17:27.892Z",
+  "_generated_at": "2026-12-16T13:25:02.703Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-16T13:17:28.767Z",
-  "_deploy_trigger": "ndzr2e"
+  "_last_deploy": "2026-12-16T13:25:03.577Z",
+  "_deploy_trigger": "93l6jm"
 }
